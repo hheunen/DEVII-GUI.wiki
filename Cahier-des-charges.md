@@ -46,11 +46,10 @@ En ce qui concerne le MVP il regroupera les fonctionnalités de base comme l'enr
 ## Demandes fonctionnelles
 
 ### Objectifs principaux
-Le client souhaite un logiciel développé en python avec la possibilité de créer, se connecter sur plusieurs profils et lui permettant de centraliser les différents enquêtes et de les catégoriser par état (toujours en cours ou terminée). Elles devront être regroupées sur une interface graphique ainsi que les différentes informations qui les concernent, telles que:
-* La liste des suspects
-* Les différents lieux concernés
-* Les preuves (empreintes, analyse d'ADN, enregistrement audio et visuel, etc)
-* Un indicateur du taux de criminalité par rapport au nombre d'enquête pour un lieu donné
+* Tout d'abord, il est nécessaire de pouvoir enregistrer et suivre de manière exhaustive les détails de chaque animal, y compris des informations telles que la race, l'âge, l'état de santé et d'autres caractéristiques pertinentes.
+* Ensuite, la gestion des soins doit être intégrée au projet : vaccinations, reproductions, suivi des maladies et de leurs symptômes, traitements médicaux... pour garantir le suivi approprié de la santé et du bien-être des animaux.
+* Des rapports réguliers sous forme de dashboard et de fichiers PDF devront être produits, incluant les effectifs, les historiques de reproduction, les échéances de vaccination, les ventes prévues, ...
+* Enfin, la mise en place d'alertes et de rappels est importante pour ne pas manquer les échéances importantes, comme les prochaines vaccinations ou les rendez-vous vétérinaires planifiés.
 
 ## Exigences non fonctionnel
 
