@@ -1,13 +1,12 @@
 # Cahier des charges 
-Charlier Martin<br>
+Henri Heunen<br>
 Ciamala Kombe Greg Mukendi<br>
-Zanmo Kenfack Wilfried   
 16 août 2024
 
 ***
 
 ## Description du client
-Monsieur Martin Dupond travaille dans la police depuis plus de 15 ans, il se spécialise dans les enquêtes criminelles. Son rôle consiste à résoudre les enquêtes et à enregistrer toutes les informations qui y sont liées.
+Le client qui vous contacte pour ce projet est un éleveur qui souhaite rationaliser la gestion de son cheptel pour gagner du temps dans la partie administrative, et optimiser le travail réalisé en centralisant les informations.
 
 ***
 
@@ -53,40 +52,14 @@ Le client souhaite un logiciel développé en python avec la possibilité de cr�
 * Les preuves (empreintes, analyse d'ADN, enregistrement audio et visuel, etc)
 * Un indicateur du taux de criminalité par rapport au nombre d'enquête pour un lieu donné
 
-### Implémentation supplémentaire pour les preuves
-
-M.Dupond souhaiterait avoir la possibilité de voir les lieux du crime d'un point de vue satellitaire à l'aide d'une interface, l'enqueteur voudrait aussi l'ajout d'enregistrement audio (intérrogatoire).
-
-### Outils complémentaire
-
-Le client souhaite un algorithme lui permettant de voir les probabilités qu'un suspect soit potentiellement coupable ou non. Il voudrait aussi la possibilité de pouvoir afficher une ligne temporelle sur les activités d'un suspect comme par exemple où se trouvait le suspect à une date et heure donnée.Pour se détendre avec ses collègues M.Dupond aimerait avoir un blog (chat textuel) où il pourrait plaisanter avec les autres enquêteurs. Pour pouvoir améliorer l'organisation des enquêtes il souhaiterait la création d'un agenda commun entre collègues.
-
-***
-
 ## Exigences non fonctionnel
 
-Etant donné que le client travail pour la police les interfaces et différents visuel du programme doivent être sobre et en conformité avec son métier. Il voudrait aussi que le programme soit réalisé en python et l'utilisation d'une classe générique pour les dossiers criminels. 
-
-***
-
-### Système de notification
-
-Le client pourrait avoir la possibilité de recevoir des notifications sous forme SMS ou sous format mail pour la mise à jour de l'état d'une enquête. Cependant il devra être paramètrable comme par exemple pour les week-ends, les soirées ou encore les vacances.
-
-***
-
-### Gestion de la maintenance 
-Le client souhaite que l'on prenne en main la maintenance et qu'on lui fasse un suivit tout les mois pour les potentiels modifications.
-
-***
-
-## MVP
-Un programme qui va gérer plusieurs enquêtes en les regroupant et en les catégorisant par rapport à la gravité des faits et à la date de l’enquête. Chaque enquête sera implémentée avec différentes catégories comme le type d’enquête (infraction, délit, crime), la liste des suspects, le lieu du crime, la date ou encore les preuves et les témoins.
+L'application pourra être navigable via une interface graphique. Il voudrait aussi que le programme soit réalisé en python et l'utilisations de classes génériques pour les animaux et leurs soins. 
 
 ***
 
 ## Le coût du projet 
-Estimation du temps de travail: 50 heures  
-tarif par heure: 52€/h
+Estimation du temps de travail: 30 heures  
+tarif par heure: 45€/h
 
 ***
