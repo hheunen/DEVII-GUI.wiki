@@ -46,6 +46,8 @@ En ce qui concerne le MVP il regroupera les fonctionnalités de base comme l'enr
 ## Demandes fonctionnelles
 
 ### Objectifs principaux
+Le client souhaite un programme pouvant rationaliser la gestion de son cheptel pour gagner du temps dans la partie administrative, et optimiser le travail réalisé en centralisant les informations. Ce dernier devra comprendre ces points :
+
 * Tout d'abord, il est nécessaire de pouvoir enregistrer et suivre de manière exhaustive les détails de chaque animal, y compris des informations telles que la race, l'âge, l'état de santé et d'autres caractéristiques pertinentes.
 * Ensuite, la gestion des soins doit être intégrée au projet : vaccinations, reproductions, suivi des maladies et de leurs symptômes, traitements médicaux... pour garantir le suivi approprié de la santé et du bien-être des animaux.
 * Des rapports réguliers sous forme de dashboard et de fichiers PDF devront être produits, incluant les effectifs, les historiques de reproduction, les échéances de vaccination, les ventes prévues, ...
