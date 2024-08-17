@@ -27,4 +27,10 @@ Ainsi cela modifiera correctement le fichier CSV.
 Le logging est gérer par les méthodes de CSVManager.
 Lorsqu'une de ses modes est appelée en plus du traitement CSV, il y a un message de log qui est généré.
 
+### Repetory
+
+Cette classe avait été utilisée au début du code afin de pouvoir stocker la liste des fichiers d'un dossier précis. 
+Elle est désormais obsolète car nous avons procédé autrement. Nous l'avons conservé dans le code dans un dossier 'Classe obselète'. 
+Car elle pourrait peut-être utilisée dans l'idée d'améliorer l'application.
+
 
