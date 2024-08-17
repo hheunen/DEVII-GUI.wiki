@@ -1,9 +1,11 @@
 # Acceuil
-https://github.com/hheunen/DEVII-GUI/wiki
+[Home](https://github.com/hheunen/DEVII-GUI/wiki)
 
 # Projet
-https://github.com/hheunen/DEVII-GUI/wiki/Cahier-des-charges
+[Cahier des charges](https://github.com/hheunen/DEVII-GUI/wiki/Cahier-des-charges)
 
-https://github.com/hheunen/DEVII-GUI/wiki/Documentation
+[Documentation](https://github.com/hheunen/DEVII-GUI/wiki/Documentation)
 
-https://github.com/hheunen/DEVII-GUI/wiki/Sch%C3%A9ma-d'architecture
+[Schéma d'architecture](https://github.com/hheunen/DEVII-GUI/wiki/Sch%C3%A9ma-d'architecture)
+
+[Schéma UML](https://github.com/hheunen/DEVII-GUI/wiki/Sch%C3%A9ma-UML)
