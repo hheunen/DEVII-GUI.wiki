@@ -6,17 +6,17 @@ Ciamala Kombe Greg Mukendi<br>
 ***
 
 ## Description du client
-Le client qui vous contacte pour ce projet est un éleveur travaillant localement son cheptel dans une ferme. 
+Le client est un employé d'une ferme qui possède un cheptel. Il dispose de plusieurs espèces différentes de troupeaux
 
 ***
 
 ## Présentation du Projet et de la problématique
-Notre client est dans un problème de gestion d'informations et de données, l'agrandissement de son cheptel rend de plus en plus difficile l'organisation des animaux et de leurs traitements/soins. Tous cela engrange une perte de temps importante lorsqu'il s'agît de retrouver l'information.
+Notre client est dans un problème de gestion d'informations et de données, l'agrandissement de son cheptel rend de plus en plus difficile l'organisation des animaux et de leurs traitements/soins. Tous cela engrange une perte de temps importante lorsqu'il s'agît de retrouver l'information. 
 
 ***
 
 ## Objectif du client
-Dans ce contexte précis, notre client aimerait se doter d'une application de suivie permettant d'informatiser la gestion des informations des ces animaux, ainsi que de pouvoir y rajoutez des dates et rappels.
+Dans ce contexte précis, notre client aimerait se doter d'une application de suivie permettant d'informatiser la gestion des informations des ces animaux, ainsi que de pouvoir y rajoutez des dates et rappels. Il souhaite pouvoir avoir un suivi médical de chacun de ses animaux. Et de pouvoir en extraire des documents ayant toutes ces données.
 
 Le résultat final devrait permettre à notre client d'optimiser son temps et de pouvoir accélérer les traitements de son cheptel.
 
