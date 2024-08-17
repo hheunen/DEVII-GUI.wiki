@@ -1,4 +1,4 @@
-### Explication du code
+# Explication du code
 
 Notre code a pour objectif de lire un répertoire et d'en stocker les métadonnées des fichiers dans un fichier csv. De plus il conserve un historique des changements sur les fichier effectué dans le dit répertoire dans un fichier log.
 
@@ -22,7 +22,7 @@ Ainsi cela modifiera correctement le fichier CSV.
 
 ## Autres informations 
 
-# Logging
+### Logging
 
 Le logging est gérer par les méthodes de CSVManager.
 Lorsqu'une de ses modes est appelée en plus du traitement CSV, il y a un message de log qui est généré.
