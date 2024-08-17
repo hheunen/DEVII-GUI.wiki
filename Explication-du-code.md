@@ -3,8 +3,8 @@
 Notre code a pour objectif de lire un répertoire et d'en stocker les métadonnées des fichiers dans un fichier csv. De plus il conserve un historique des changements sur les fichier effectué dans le dit répertoire dans un fichier log.
 
 Notre code a 2 commandes possible : 
---reboot "pathname"
---dir "pathname"
+* --reboot "pathname"
+* --dir "pathname"
 
 ## reboot
 
