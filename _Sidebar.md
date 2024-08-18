@@ -4,7 +4,7 @@
 # Projet
 [Cahier des charges](https://github.com/hheunen/DEVII-GUI/wiki/Cahier-des-charges)
 
-[Documentation](https://github.com/hheunen/DEVII-GUI/wiki/Documentation)
+[Méthodes](https://github.com/hheunen/DEVII-GUI/wiki/Liste-des-m%C3%A9thodes-des-classes)
 
 [Schéma d'architecture](https://github.com/hheunen/DEVII-GUI/wiki/Sch%C3%A9ma-d'architecture)
 
