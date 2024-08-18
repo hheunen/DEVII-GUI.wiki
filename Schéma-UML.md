@@ -33,3 +33,5 @@ Il existe 5 classes spécifiques à chaque objectif:
 * une classe pour afficher le menu principale  
 * une classe pour lister les animaux et leurs soins  
 * une classe pour générer un rapport en PDF  
+
+A notez pour ces dernières que seuls les attributs d'instances de données importantes ont été représentés, il y a une liste de composants (boutons, scroll liste, etc.) qui n'ont pas été représentez histoire de place.
