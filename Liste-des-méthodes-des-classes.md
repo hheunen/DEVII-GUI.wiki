@@ -82,3 +82,40 @@ POST: Le manager de l'objet reçoit une valeur 'rapport' dans son attribut d'aff
 Permet de générer un nouveau rapport qui pourra ensuite être utilisez dans la création d'un fichier PDF.  
 PRE: -   
 POST: Un string est crée à partir des données de chaques animaux enregistrées, tous cela est ensuite incorporé dans un attribut d'instance.
+
+###  sauvegarder_pdf (self, _(instance)_)
+Sauvegarde le rapport généré dans un fichier PDF.  
+PRE: -   
+POST: Un canvas est crée dans lequel sera construit le corps de notre fichier, il sera ensuite utilisée et sauvegarder dans le fichier correspondant.
+
+###  retour_menu (self, _(instance)_)
+Utilisez pour revenir à l'écran de menu principale.  
+PRE: -   
+POST: Le manager de l'objet reçoit une valeur 'menu' dans son attribut d'affichage actuel lui indiquant de revenir à l'écran portant le même nom.
+
+## Spécifications de la classe Soin
+###  __ str__ (self)
+Nous permet de surcharger les méthodes permettant de lire l'objet (ex. `print()`).  
+PRE: -   
+POST: Renvoie un string personnaliser indiquant les données spécifique de l'objet 'Soin' concerner.
+
+## Spécifications de la classe SoinsScreen
+###  on_pre_enter (self, _(instance)_)
+Dès l'entrer de l'objet, un _DropDown_ sera créer à partir des infos de pseudo de chaque animaux. Ce bouton sera ensuite rajouté à l'habillage et utilisé pour sélectionner un animal à qui l'on va rajouter un soin.  
+PRE: -   
+POST: Un listage de chaque pseudo d'animal est fait pour instancier le nouveau DropDown qui sera ensuite ajouté à l'habillage de l'écran.
+
+###  selected_animal (self, _(instance)_)
+Cette méthode gère la sélection d'un animal choisi dans le DropDown créer dans les deux méthodes précédentes.  
+PRE: -   
+POST: L'attribut d'instance contenant l'animal choisi reçoit une nouvelle valeur qui est l'animal sélectionnez, le DropDown ultérieurement afficher sera fermer pour mettre fin à la sélection.
+
+###  ajouter_soin (self, _(instance)_)
+Dans le même système que pour l'animal, les attributs d'instance correspondantes serviront d'intermédiaire pour créer un nouvelle objet 'Soin' planifier sur plan de la classe du même nom.  
+PRE: -   
+POST: Dans le cas où chaque input correspondants est remplit, le code passera dans la section permettant de créer le nouvelle objet 'Soin' qui sera directement instancier à l'objet de animal correspondant.
+
+###  retour_menu (self, _(instance)_)
+Utilisez pour revenir à l'écran de menu principale.  
+PRE: -   
+POST: Le manager de l'objet reçoit une valeur 'menu' dans son attribut d'affichage actuel lui indiquant de revenir à l'écran portant le même nom.
